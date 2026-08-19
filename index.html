@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>207 Invernos — Arquivo</title>
+<meta name="description" content="Um arquivo. Alguns nomes, alguns lugares, alguma coisa que ainda não terminou.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Courier+Prime:wght@400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ruído/grão sobre tudo -->
+<div class="grao" aria-hidden="true"></div>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO 1 — ABERTURA                                     -->
+<!-- ===================================================== -->
+<section id="abertura" class="secao secao-abertura">
+
+  <div class="abertura-fundo" aria-hidden="true">
+    <div class="abertura-ceu"></div>
+    <div class="abertura-foto"></div>
+    <div class="abertura-nevoa nevoa-1"></div>
+    <div class="abertura-nevoa nevoa-2"></div>
+    <div class="abertura-nevoa nevoa-3"></div>
+    <div class="abertura-vinheta"></div>
+  </div>
+
+  <div class="abertura-conteudo">
+    <h1 class="abertura-titulo">
+      <span>207</span>
+      <span>INVERNOS</span>
+    </h1>
+  </div>
+
+  <a href="#personagens" class="abertura-cta" aria-label="Entrar no arquivo">
+    <span>entrar</span>
+    <span class="abertura-cta-linha"></span>
+  </a>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO 2 — PERSONAGENS                                  -->
+<!-- ===================================================== -->
+<section id="personagens" class="secao secao-personagens">
+
+  <div class="secao-cabecalho">
+    <span class="secao-rotulo">Arquivo pessoal</span>
+    <h2 class="secao-titulo">Personagens</h2>
+    <p class="secao-subtitulo">Não são fichas. São fragmentos. Clique quando quiser olhar mais de perto.</p>
+  </div>
+
+  <div class="personagens-grade" id="personagens-grade">
+    <!-- as 5 fichas são geradas por script.js a partir de content.js -->
+  </div>
+
+</section>
+
+<!-- Modal de ficha — reaproveitado pelos 5 personagens -->
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal-ficha" role="dialog" aria-modal="true" aria-labelledby="modal-nome" tabindex="-1" id="modal-ficha">
+    <button class="modal-fechar" id="modal-fechar" aria-label="Fechar ficha" type="button">
+      <span aria-hidden="true">×</span>
+    </button>
+    <div class="modal-conteudo" id="modal-conteudo">
+      <!-- preenchido dinamicamente pelo script.js -->
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO 3 — ATLAS DE LONDRES                             -->
+<!-- ===================================================== -->
+<section id="atlas" class="secao secao-atlas">
+
+  <div class="secao-cabecalho">
+    <span class="secao-rotulo">02 · Atlas</span>
+    <h2 class="secao-titulo">Londres</h2>
+    <p class="secao-subtitulo">O mapa não precisa contar tudo. Basta mostrar onde as coisas começam.</p>
+  </div>
+
+  <div class="atlas-mapa-moldura">
+    <svg class="atlas-mapa" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet"
+     role="img" aria-label="Mapa estilizado e antigo de Londres, com os locais do universo de 207 Invernos">
+
+  <defs>
+    <filter id="atlas-textura-papel" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="3" seed="207" result="ruido"/>
+      <feColorMatrix in="ruido" type="matrix"
+        values="0 0 0 0 0.69
+                0 0 0 0 0.55
+                0 0 0 0 0.34
+                0 0 0 0.5 0"/>
+    </filter>
+    <radialGradient id="atlas-vinheta-mapa" cx="50%" cy="46%" r="72%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.78"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="600" class="atlas-fundo"/>
+
+  <g class="atlas-grade">
+      <line x1="80" y1="0" x2="80" y2="600" class="atlas-grade-linha"/>
+      <line x1="160" y1="0" x2="160" y2="600" class="atlas-grade-linha"/>
+      <line x1="240" y1="0" x2="240" y2="600" class="atlas-grade-linha"/>
+      <line x1="320" y1="0" x2="320" y2="600" class="atlas-grade-linha"/>
+      <line x1="400" y1="0" x2="400" y2="600" class="atlas-grade-linha"/>
+      <line x1="480" y1="0" x2="480" y2="600" class="atlas-grade-linha"/>
+      <line x1="560" y1="0" x2="560" y2="600" class="atlas-grade-linha"/>
+      <line x1="640" y1="0" x2="640" y2="600" class="atlas-grade-linha"/>
+      <line x1="720" y1="0" x2="720" y2="600" class="atlas-grade-linha"/>
+      <line x1="0" y1="60" x2="800" y2="60" class="atlas-grade-linha"/>
+      <line x1="0" y1="140" x2="800" y2="140" class="atlas-grade-linha"/>
+      <line x1="0" y1="220" x2="800" y2="220" class="atlas-grade-linha"/>
+      <line x1="0" y1="300" x2="800" y2="300" class="atlas-grade-linha"/>
+      <line x1="0" y1="380" x2="800" y2="380" class="atlas-grade-linha"/>
+      <line x1="0" y1="460" x2="800" y2="460" class="atlas-grade-linha"/>
+      <line x1="0" y1="540" x2="800" y2="540" class="atlas-grade-linha"/>
+  </g>
+
+  <path d="M 670.1,270.8 Q 667.5,300.0 669.3,329.0 Q 671.0,358.0 661.5,388.0 Q 651.9,418.0 605.0,425.5 Q 558.0,432.9 528.0,444.6 Q 497.9,456.2 469.1,480.1 Q 440.3,504.1 402.1,493.2 Q 364.0,482.4 322.8,485.6 Q 281.7,488.8 242.9,476.8 Q 204.2,464.7 206.9,426.9 Q 209.6,389.2 182.6,370.7 Q 155.6,352.3 159.0,326.1 Q 162.4,300.0 160.9,274.3 Q 159.4,248.5 150.7,213.8 Q 142.0,179.2 192.6,173.6 Q 243.2,168.1 268.2,148.8 Q 293.2,129.5 329.6,128.7 Q 366.1,128.0 399.7,129.3 Q 433.4,130.7 464.6,138.9 Q 495.8,147.1 521.5,161.7 Q 547.2,176.2 597.1,180.3 Q 646.9,184.4 659.9,213.0 Q 672.8,241.6 670.1,270.8 Z" class="atlas-contorno-cidade"/>
+
+  <g class="atlas-parque">
+      <circle cx="211.0" cy="64.8" r="3.4" class="atlas-arvore"/>
+      <circle cx="143.3" cy="151.9" r="2.9" class="atlas-arvore"/>
+      <circle cx="201.9" cy="133.0" r="4.8" class="atlas-arvore"/>
+      <circle cx="197.2" cy="117.8" r="5.2" class="atlas-arvore"/>
+      <circle cx="127.2" cy="122.9" r="4.5" class="atlas-arvore"/>
+      <circle cx="126.9" cy="69.7" r="4.7" class="atlas-arvore"/>
+      <circle cx="262.6" cy="154.1" r="4.3" class="atlas-arvore"/>
+      <circle cx="264.2" cy="84.4" r="3.7" class="atlas-arvore"/>
+      <circle cx="272.9" cy="118.0" r="4.7" class="atlas-arvore"/>
+      <circle cx="233.1" cy="111.6" r="4.6" class="atlas-arvore"/>
+      <circle cx="245.4" cy="79.8" r="2.6" class="atlas-arvore"/>
+      <circle cx="269.5" cy="123.2" r="3.8" class="atlas-arvore"/>
+      <circle cx="208.6" cy="134.6" r="3.4" class="atlas-arvore"/>
+      <circle cx="163.4" cy="119.7" r="3.5" class="atlas-arvore"/>
+      <circle cx="152.1" cy="53.7" r="2.6" class="atlas-arvore"/>
+      <circle cx="185.7" cy="40.3" r="3.0" class="atlas-arvore"/>
+      <circle cx="170.1" cy="99.6" r="3.4" class="atlas-arvore"/>
+      <circle cx="258.1" cy="98.7" r="4.3" class="atlas-arvore"/>
+      <circle cx="199.3" cy="124.0" r="5.1" class="atlas-arvore"/>
+      <circle cx="206.4" cy="81.0" r="5.2" class="atlas-arvore"/>
+      <circle cx="134.3" cy="122.0" r="5.4" class="atlas-arvore"/>
+      <circle cx="233.9" cy="87.7" r="4.3" class="atlas-arvore"/>
+      <circle cx="235.5" cy="159.0" r="2.5" class="atlas-arvore"/>
+      <circle cx="132.2" cy="86.8" r="4.3" class="atlas-arvore"/>
+      <circle cx="208.5" cy="142.1" r="3.4" class="atlas-arvore"/>
+      <circle cx="243.2" cy="84.9" r="5.4" class="atlas-arvore"/>
+      <circle cx="221.0" cy="69.7" r="5.5" class="atlas-arvore"/>
+      <circle cx="106.4" cy="131.4" r="5.3" class="atlas-arvore"/>
+      <circle cx="183.0" cy="90.3" r="2.2" class="atlas-arvore"/>
+      <circle cx="147.9" cy="162.7" r="4.3" class="atlas-arvore"/>
+      <circle cx="194.5" cy="115.7" r="5.4" class="atlas-arvore"/>
+      <circle cx="112.9" cy="121.9" r="2.9" class="atlas-arvore"/>
+      <circle cx="255.9" cy="120.8" r="4.3" class="atlas-arvore"/>
+      <circle cx="120.8" cy="100.9" r="4.0" class="atlas-arvore"/>
+      <circle cx="235.4" cy="142.8" r="4.6" class="atlas-arvore"/>
+      <circle cx="140.3" cy="160.6" r="5.4" class="atlas-arvore"/>
+      <circle cx="245.6" cy="87.2" r="2.8" class="atlas-arvore"/>
+      <circle cx="275.7" cy="92.9" r="4.6" class="atlas-arvore"/>
+      <circle cx="190.1" cy="101.8" r="3.4" class="atlas-arvore"/>
+      <circle cx="220.4" cy="157.2" r="5.1" class="atlas-arvore"/>
+      <circle cx="241.8" cy="120.5" r="5.3" class="atlas-arvore"/>
+      <circle cx="173.8" cy="140.2" r="2.8" class="atlas-arvore"/>
+      <circle cx="147.3" cy="84.4" r="5.1" class="atlas-arvore"/>
+      <circle cx="173.2" cy="164.3" r="4.5" class="atlas-arvore"/>
+      <circle cx="194.2" cy="85.0" r="3.8" class="atlas-arvore"/>
+      <circle cx="145.4" cy="132.7" r="4.9" class="atlas-arvore"/>
+      <circle cx="127.1" cy="64.9" r="2.5" class="atlas-arvore"/>
+      <circle cx="212.2" cy="138.9" r="4.6" class="atlas-arvore"/>
+      <circle cx="135.6" cy="152.6" r="3.2" class="atlas-arvore"/>
+      <circle cx="178.6" cy="134.1" r="4.8" class="atlas-arvore"/>
+      <circle cx="143.2" cy="118.1" r="4.7" class="atlas-arvore"/>
+      <circle cx="190.7" cy="109.7" r="3.7" class="atlas-arvore"/>
+      <circle cx="221.4" cy="59.2" r="3.9" class="atlas-arvore"/>
+      <circle cx="216.7" cy="138.5" r="2.9" class="atlas-arvore"/>
+      <circle cx="197.2" cy="61.2" r="2.3" class="atlas-arvore"/>
+      <circle cx="190.1" cy="400.0" r="4.3" class="atlas-arvore"/>
+      <circle cx="264.9" cy="413.6" r="4.3" class="atlas-arvore"/>
+      <circle cx="200.0" cy="419.6" r="3.7" class="atlas-arvore"/>
+      <circle cx="250.7" cy="434.9" r="3.4" class="atlas-arvore"/>
+      <circle cx="220.1" cy="397.6" r="2.1" class="atlas-arvore"/>
+      <circle cx="275.7" cy="426.2" r="3.5" class="atlas-arvore"/>
+      <circle cx="265.6" cy="398.4" r="2.1" class="atlas-arvore"/>
+      <circle cx="189.3" cy="407.2" r="3.5" class="atlas-arvore"/>
+      <circle cx="241.4" cy="410.0" r="2.9" class="atlas-arvore"/>
+      <circle cx="224.7" cy="374.1" r="3.2" class="atlas-arvore"/>
+      <circle cx="221.1" cy="410.7" r="4.0" class="atlas-arvore"/>
+      <circle cx="197.1" cy="411.8" r="2.9" class="atlas-arvore"/>
+      <circle cx="282.1" cy="411.2" r="2.8" class="atlas-arvore"/>
+      <circle cx="267.2" cy="398.3" r="3.4" class="atlas-arvore"/>
+      <circle cx="263.2" cy="431.7" r="3.9" class="atlas-arvore"/>
+      <circle cx="215.6" cy="414.9" r="3.7" class="atlas-arvore"/>
+      <circle cx="229.4" cy="433.7" r="3.2" class="atlas-arvore"/>
+      <circle cx="233.1" cy="419.9" r="3.3" class="atlas-arvore"/>
+      <circle cx="207.3" cy="399.3" r="2.7" class="atlas-arvore"/>
+      <circle cx="233.4" cy="401.9" r="2.7" class="atlas-arvore"/>
+  </g>
+
+  <g class="atlas-quarteiroes">
+      <rect x="331.9" y="318.8" width="11.2" height="13.5" transform="rotate(-6.0 337.5 325.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="374.3" y="306.6" width="10.4" height="8.0" transform="rotate(-2.2 379.5 310.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="409.9" y="181.7" width="13.7" height="13.1" transform="rotate(-4.3 416.8 188.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="397.6" y="337.2" width="8.0" height="6.4" transform="rotate(6.6 401.6 340.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="337.5" y="245.1" width="8.7" height="10.6" transform="rotate(2.4 341.8 250.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="322.5" y="317.8" width="14.6" height="12.8" transform="rotate(7.2 329.8 324.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="328.9" y="175.3" width="12.6" height="11.5" transform="rotate(-6.9 335.2 181.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="404.6" y="261.4" width="6.4" height="6.4" transform="rotate(-1.7 407.8 264.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="299.3" y="219.7" width="4.2" height="6.0" transform="rotate(8.0 301.4 222.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="458.3" y="271.5" width="10.3" height="7.5" transform="rotate(5.9 463.5 275.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="330.4" y="209.7" width="5.9" height="6.2" transform="rotate(7.6 333.4 212.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="467.4" y="225.3" width="6.7" height="11.7" transform="rotate(-5.1 470.8 231.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="345.1" y="157.8" width="13.1" height="7.5" transform="rotate(-6.9 351.7 161.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="426.1" y="248.2" width="6.7" height="5.0" transform="rotate(-7.3 429.5 250.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="486.4" y="302.8" width="18.4" height="15.1" transform="rotate(5.6 495.6 310.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="322.1" y="313.3" width="9.1" height="13.2" transform="rotate(3.5 326.7 319.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="351.6" y="244.7" width="14.3" height="11.0" transform="rotate(-1.0 358.7 250.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="479.2" y="242.8" width="13.5" height="8.8" transform="rotate(-3.4 486.0 247.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="451.4" y="230.4" width="5.9" height="4.6" transform="rotate(-2.2 454.4 232.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="400.4" y="264.1" width="5.6" height="5.6" transform="rotate(-8.0 403.1 267.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="409.4" y="267.1" width="12.1" height="7.5" transform="rotate(1.4 415.4 270.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="317.3" y="177.5" width="4.7" height="5.0" transform="rotate(3.4 319.7 180.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="303.9" y="186.1" width="5.0" height="7.8" transform="rotate(-1.6 306.4 190.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="363.0" y="154.2" width="11.0" height="10.4" transform="rotate(2.4 368.5 159.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="288.0" y="278.6" width="14.2" height="11.6" transform="rotate(-4.8 295.1 284.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="308.7" y="222.9" width="12.5" height="10.8" transform="rotate(-3.3 315.0 228.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="463.1" y="318.0" width="12.9" height="11.9" transform="rotate(-8.0 469.6 324.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="322.7" y="299.2" width="9.4" height="7.6" transform="rotate(-0.8 327.4 303.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="347.0" y="250.3" width="10.7" height="11.5" transform="rotate(-3.2 352.3 256.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="385.4" y="147.6" width="8.3" height="4.2" transform="rotate(-7.9 389.6 149.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="321.3" y="255.9" width="13.5" height="10.8" transform="rotate(7.2 328.0 261.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="314.0" y="301.3" width="9.0" height="6.0" transform="rotate(-3.1 318.5 304.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="510.7" y="235.8" width="7.7" height="11.5" transform="rotate(-0.7 514.5 241.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="387.4" y="152.0" width="6.5" height="5.6" transform="rotate(4.9 390.6 154.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="469.8" y="321.7" width="10.8" height="6.1" transform="rotate(-7.4 475.1 324.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="351.2" y="322.2" width="9.1" height="7.5" transform="rotate(-4.3 355.8 326.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="378.8" y="269.8" width="12.9" height="15.4" transform="rotate(-4.6 385.2 277.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="405.3" y="336.4" width="15.9" height="8.5" transform="rotate(-3.1 413.2 340.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="398.9" y="331.8" width="7.0" height="6.1" transform="rotate(-0.4 402.4 334.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="509.9" y="201.6" width="14.3" height="7.8" transform="rotate(7.3 517.0 205.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="450.6" y="204.6" width="5.5" height="6.1" transform="rotate(-7.9 453.4 207.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="371.0" y="168.5" width="5.9" height="6.7" transform="rotate(-5.2 374.0 171.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="350.5" y="323.3" width="14.7" height="7.6" transform="rotate(2.1 357.8 327.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="422.3" y="199.6" width="7.6" height="6.4" transform="rotate(7.5 426.2 202.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="497.7" y="279.6" width="9.1" height="9.7" transform="rotate(2.4 502.2 284.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="399.1" y="288.0" width="6.9" height="8.4" transform="rotate(-2.4 402.5 292.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="395.4" y="266.9" width="8.7" height="8.8" transform="rotate(3.3 399.8 271.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="464.6" y="183.6" width="15.1" height="12.1" transform="rotate(-3.2 472.1 189.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="358.3" y="282.9" width="10.5" height="8.0" transform="rotate(-4.0 363.6 286.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="433.0" y="330.7" width="9.9" height="7.6" transform="rotate(1.3 438.0 334.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="447.4" y="231.1" width="8.8" height="11.2" transform="rotate(-1.6 451.8 236.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="354.1" y="154.8" width="13.1" height="9.1" transform="rotate(3.9 360.7 159.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="387.8" y="220.1" width="9.2" height="6.2" transform="rotate(-6.9 392.4 223.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="501.3" y="224.9" width="15.7" height="15.0" transform="rotate(-0.5 509.1 232.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="424.8" y="167.4" width="6.7" height="4.2" transform="rotate(-4.1 428.2 169.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="398.4" y="322.0" width="7.6" height="7.7" transform="rotate(-0.2 402.2 325.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="474.0" y="278.0" width="13.6" height="7.5" transform="rotate(-6.8 480.8 281.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="360.6" y="330.3" width="6.9" height="5.4" transform="rotate(2.2 364.0 333.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="395.0" y="219.2" width="7.7" height="6.9" transform="rotate(-4.4 398.9 222.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="440.2" y="274.9" width="11.7" height="8.4" transform="rotate(-3.1 446.1 279.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="296.7" y="232.3" width="9.6" height="11.9" transform="rotate(3.2 301.5 238.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="320.8" y="261.6" width="5.3" height="5.5" transform="rotate(-2.2 323.5 264.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="373.1" y="323.4" width="12.6" height="11.1" transform="rotate(-1.5 379.4 329.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="330.0" y="215.6" width="7.9" height="5.8" transform="rotate(-2.5 333.9 218.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="397.0" y="223.6" width="8.2" height="7.7" transform="rotate(-2.5 401.1 227.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="432.2" y="278.0" width="12.7" height="10.4" transform="rotate(5.1 438.6 283.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="473.5" y="272.6" width="8.1" height="8.3" transform="rotate(5.1 477.5 276.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="338.9" y="218.8" width="10.3" height="9.4" transform="rotate(-0.7 344.1 223.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="357.8" y="282.6" width="5.3" height="4.4" transform="rotate(5.4 360.5 284.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="296.1" y="203.1" width="6.4" height="11.2" transform="rotate(-7.4 299.3 208.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="409.2" y="220.0" width="12.4" height="11.3" transform="rotate(7.2 415.4 225.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="311.4" y="205.9" width="5.2" height="6.5" transform="rotate(7.4 314.0 209.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="357.4" y="256.3" width="15.5" height="12.1" transform="rotate(-2.1 365.2 262.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="328.9" y="232.6" width="16.8" height="13.5" transform="rotate(-7.3 337.3 239.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="301.2" y="183.7" width="13.9" height="11.7" transform="rotate(6.7 308.1 189.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="343.3" y="256.2" width="13.5" height="8.3" transform="rotate(-5.0 350.0 260.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="449.1" y="213.4" width="9.1" height="8.8" transform="rotate(-5.5 453.6 217.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="391.6" y="270.0" width="12.0" height="11.6" transform="rotate(-3.2 397.5 275.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="348.9" y="259.4" width="12.7" height="11.5" transform="rotate(5.4 355.3 265.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="340.1" y="229.3" width="4.4" height="6.8" transform="rotate(4.5 342.3 232.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="365.3" y="312.4" width="5.7" height="3.7" transform="rotate(-0.9 368.2 314.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="462.2" y="273.1" width="15.8" height="14.7" transform="rotate(3.4 470.1 280.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="267.5" y="242.7" width="9.4" height="11.3" transform="rotate(-6.6 272.2 248.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="448.1" y="251.4" width="11.3" height="11.0" transform="rotate(2.8 453.8 256.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="429.4" y="165.7" width="9.1" height="7.4" transform="rotate(5.0 434.0 169.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="323.0" y="214.7" width="14.4" height="8.6" transform="rotate(-0.6 330.1 219.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="295.2" y="277.6" width="12.6" height="7.3" transform="rotate(0.5 301.5 281.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="344.2" y="208.2" width="8.0" height="4.4" transform="rotate(1.9 348.2 210.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="343.8" y="150.5" width="10.9" height="5.7" transform="rotate(-0.8 349.3 153.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="312.4" y="178.0" width="6.9" height="10.5" transform="rotate(-1.0 315.8 183.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="281.9" y="154.4" width="6.9" height="9.2" transform="rotate(-6.1 285.3 159.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="344.0" y="181.1" width="9.8" height="12.9" transform="rotate(6.3 348.9 187.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="226.0" y="164.7" width="9.7" height="7.9" transform="rotate(-7.3 230.9 168.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="267.1" y="228.0" width="11.2" height="8.7" transform="rotate(1.2 272.7 232.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="360.3" y="221.0" width="14.0" height="7.9" transform="rotate(-1.3 367.3 225.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="332.5" y="156.8" width="12.5" height="7.8" transform="rotate(-0.6 338.8 160.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="226.4" y="141.4" width="11.2" height="11.5" transform="rotate(7.9 232.1 147.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="265.9" y="177.5" width="10.5" height="9.4" transform="rotate(3.4 271.2 182.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="329.1" y="190.1" width="10.1" height="6.1" transform="rotate(-2.2 334.1 193.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="287.4" y="170.5" width="10.0" height="8.0" transform="rotate(4.1 292.4 174.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="269.4" y="227.8" width="10.5" height="10.9" transform="rotate(1.6 274.6 233.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="317.4" y="159.9" width="9.3" height="7.2" transform="rotate(6.9 322.1 163.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="260.2" y="176.5" width="9.1" height="6.9" transform="rotate(6.3 264.8 180.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="245.7" y="232.9" width="12.3" height="10.5" transform="rotate(7.5 251.9 238.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="230.4" y="224.1" width="11.7" height="9.6" transform="rotate(5.1 236.2 228.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="238.9" y="195.0" width="11.6" height="9.4" transform="rotate(0.1 244.7 199.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="277.3" y="129.0" width="12.0" height="12.9" transform="rotate(5.6 283.3 135.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="239.3" y="157.4" width="9.5" height="10.3" transform="rotate(2.3 244.0 162.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="352.9" y="145.7" width="7.1" height="12.9" transform="rotate(4.2 356.4 152.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="326.4" y="167.3" width="12.4" height="12.6" transform="rotate(-4.9 332.6 173.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="285.1" y="231.6" width="16.7" height="8.5" transform="rotate(-4.2 293.4 235.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="351.4" y="185.2" width="6.7" height="10.9" transform="rotate(0.2 354.8 190.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="331.8" y="204.2" width="11.4" height="7.7" transform="rotate(-0.0 337.5 208.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="350.1" y="165.1" width="7.5" height="9.3" transform="rotate(-1.7 353.8 169.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="322.0" y="177.4" width="11.1" height="13.8" transform="rotate(-6.1 327.5 184.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="322.3" y="146.2" width="14.5" height="9.2" transform="rotate(-7.4 329.5 150.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="306.6" y="206.7" width="16.0" height="8.4" transform="rotate(-6.5 314.6 210.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="278.9" y="238.3" width="12.6" height="8.2" transform="rotate(4.5 285.2 242.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="290.9" y="115.4" width="6.8" height="8.8" transform="rotate(-5.8 294.3 119.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="230.4" y="182.1" width="11.7" height="9.4" transform="rotate(-0.5 236.2 186.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="280.0" y="241.1" width="13.1" height="11.3" transform="rotate(6.3 286.6 246.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="329.2" y="183.8" width="4.2" height="5.1" transform="rotate(-0.2 331.3 186.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="662.6" y="340.0" width="9.0" height="5.0" transform="rotate(4.7 667.1 342.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="487.2" y="337.0" width="10.1" height="6.8" transform="rotate(-5.0 492.2 340.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="533.0" y="307.4" width="13.4" height="12.2" transform="rotate(5.3 539.7 313.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="471.5" y="328.4" width="13.7" height="10.7" transform="rotate(7.1 478.3 333.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="492.2" y="268.1" width="5.9" height="8.8" transform="rotate(1.9 495.2 272.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="577.9" y="242.1" width="8.5" height="7.3" transform="rotate(6.5 582.1 245.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="627.7" y="295.5" width="7.3" height="5.1" transform="rotate(4.3 631.4 298.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="456.8" y="355.0" width="9.8" height="12.1" transform="rotate(-1.8 461.7 361.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="588.6" y="326.7" width="8.3" height="9.1" transform="rotate(-2.2 592.7 331.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="503.5" y="250.1" width="4.8" height="7.8" transform="rotate(5.0 505.9 254.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="516.4" y="252.1" width="11.3" height="10.0" transform="rotate(4.9 522.0 257.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="478.5" y="363.0" width="11.3" height="10.5" transform="rotate(3.2 484.2 368.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="595.0" y="405.8" width="5.4" height="5.9" transform="rotate(-1.2 597.7 408.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="526.1" y="288.5" width="7.3" height="5.9" transform="rotate(-0.6 529.7 291.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="535.2" y="321.1" width="4.4" height="6.3" transform="rotate(-0.7 537.4 324.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="570.9" y="312.3" width="8.9" height="8.9" transform="rotate(0.6 575.3 316.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="615.3" y="319.7" width="8.9" height="6.6" transform="rotate(-0.9 619.8 323.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="613.8" y="380.8" width="11.1" height="8.3" transform="rotate(-2.1 619.4 385.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="449.7" y="338.6" width="7.4" height="10.7" transform="rotate(-2.0 453.3 344.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="537.8" y="346.2" width="7.8" height="6.5" transform="rotate(6.0 541.7 349.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="502.1" y="382.1" width="11.7" height="7.2" transform="rotate(-4.9 508.0 385.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="499.5" y="357.9" width="10.1" height="7.4" transform="rotate(-7.8 504.5 361.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="527.5" y="284.1" width="10.5" height="9.7" transform="rotate(0.1 532.8 288.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="488.9" y="312.5" width="6.3" height="3.8" transform="rotate(-0.4 492.0 314.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="497.4" y="316.3" width="5.1" height="5.7" transform="rotate(1.5 500.0 319.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="585.6" y="322.2" width="5.7" height="8.9" transform="rotate(1.8 588.4 326.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="479.2" y="328.4" width="4.3" height="4.1" transform="rotate(3.7 481.4 330.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="638.0" y="301.9" width="8.3" height="8.0" transform="rotate(6.7 642.1 306.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="518.2" y="386.0" width="4.1" height="6.3" transform="rotate(2.9 520.3 389.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="580.7" y="392.1" width="9.5" height="9.7" transform="rotate(-7.3 585.5 397.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="575.0" y="357.5" width="7.8" height="10.2" transform="rotate(-2.7 578.9 362.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="656.1" y="355.9" width="5.8" height="5.7" transform="rotate(-6.9 658.9 358.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="642.9" y="322.9" width="6.2" height="4.6" transform="rotate(4.1 646.0 325.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="502.2" y="400.3" width="10.6" height="7.2" transform="rotate(7.4 507.5 403.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="536.7" y="319.9" width="11.1" height="9.2" transform="rotate(-3.4 542.3 324.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="535.0" y="338.3" width="6.6" height="9.5" transform="rotate(2.1 538.3 343.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="524.9" y="403.9" width="7.4" height="4.3" transform="rotate(6.1 528.6 406.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="543.8" y="402.4" width="13.9" height="9.2" transform="rotate(4.3 550.7 407.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="578.3" y="304.3" width="7.6" height="4.7" transform="rotate(-5.7 582.0 306.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="566.7" y="270.1" width="6.0" height="6.1" transform="rotate(4.7 569.8 273.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="594.3" y="278.3" width="8.1" height="8.8" transform="rotate(4.5 598.4 282.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="475.9" y="356.4" width="7.2" height="5.8" transform="rotate(-4.4 479.5 359.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="546.4" y="244.5" width="7.9" height="6.3" transform="rotate(2.5 550.3 247.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="570.9" y="252.2" width="6.8" height="7.5" transform="rotate(2.5 574.3 256.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="468.5" y="290.6" width="7.2" height="5.1" transform="rotate(-7.5 472.1 293.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="582.4" y="314.4" width="8.2" height="11.3" transform="rotate(2.8 586.5 320.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="470.1" y="362.4" width="5.2" height="5.8" transform="rotate(5.8 472.7 365.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="599.1" y="270.8" width="3.5" height="6.3" transform="rotate(-4.0 600.8 273.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="516.6" y="359.5" width="9.1" height="6.9" transform="rotate(5.7 521.2 362.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="512.7" y="310.5" width="7.4" height="7.1" transform="rotate(7.1 516.4 314.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="536.2" y="247.5" width="5.9" height="4.3" transform="rotate(2.4 539.2 249.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="621.5" y="315.9" width="4.6" height="7.8" transform="rotate(-3.6 623.8 319.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="638.4" y="314.9" width="10.2" height="9.2" transform="rotate(-0.8 643.5 319.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="481.9" y="377.3" width="7.1" height="6.2" transform="rotate(-1.4 485.4 380.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="490.4" y="277.7" width="7.3" height="4.6" transform="rotate(-3.4 494.0 280.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="526.1" y="254.3" width="6.7" height="8.4" transform="rotate(3.2 529.4 258.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="471.5" y="293.1" width="9.9" height="5.4" transform="rotate(1.7 476.4 295.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="648.2" y="351.0" width="8.1" height="7.3" transform="rotate(-7.4 652.3 354.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="645.0" y="355.8" width="4.7" height="3.7" transform="rotate(-5.0 647.3 357.6)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="474.2" y="301.9" width="8.1" height="11.8" transform="rotate(-7.5 478.3 307.9)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="542.7" y="314.3" width="10.3" height="7.4" transform="rotate(-6.4 547.8 318.0)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="548.0" y="358.0" width="7.9" height="9.0" transform="rotate(-2.6 551.9 362.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="632.4" y="371.5" width="6.8" height="6.5" transform="rotate(-2.2 635.8 374.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="542.3" y="273.9" width="7.1" height="5.0" transform="rotate(3.8 545.9 276.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="576.1" y="391.1" width="11.2" height="10.2" transform="rotate(0.4 581.7 396.2)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="614.6" y="339.6" width="12.7" height="7.8" transform="rotate(-4.3 621.0 343.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="625.3" y="290.0" width="6.0" height="5.8" transform="rotate(-6.8 628.3 292.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="481.9" y="269.9" width="11.0" height="11.5" transform="rotate(6.4 487.4 275.7)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="481.5" y="343.7" width="10.0" height="11.5" transform="rotate(0.1 486.5 349.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="461.2" y="293.6" width="4.0" height="5.3" transform="rotate(7.5 463.2 296.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="536.9" y="388.4" width="11.3" height="6.2" transform="rotate(-4.3 542.6 391.5)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="488.5" y="353.7" width="5.1" height="5.2" transform="rotate(0.1 491.1 356.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="531.8" y="402.8" width="4.9" height="4.7" transform="rotate(7.9 534.2 405.1)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="560.4" y="363.2" width="6.1" height="7.3" transform="rotate(0.4 563.4 366.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="568.3" y="286.1" width="5.0" height="5.5" transform="rotate(-3.7 570.8 288.8)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="488.2" y="351.3" width="9.7" height="6.3" transform="rotate(3.0 493.1 354.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="564.1" y="262.3" width="5.3" height="6.0" transform="rotate(1.9 566.7 265.3)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="607.3" y="320.1" width="3.2" height="4.6" transform="rotate(0.3 608.9 322.4)" class="atlas-quarteirao atlas-quarteirao--denso"/>
+      <rect x="514.6" y="497.7" width="11.7" height="14.7" transform="rotate(7.5 520.4 505.0)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="575.7" y="457.8" width="7.6" height="7.4" transform="rotate(3.1 579.5 461.5)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="572.8" y="415.2" width="7.1" height="6.9" transform="rotate(-5.8 576.4 418.6)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="573.4" y="457.4" width="10.7" height="13.9" transform="rotate(-7.5 578.7 464.3)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="510.5" y="457.5" width="11.6" height="15.3" transform="rotate(7.2 516.3 465.2)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="452.0" y="461.8" width="15.3" height="10.3" transform="rotate(-1.5 459.6 467.0)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="437.7" y="421.9" width="12.8" height="10.5" transform="rotate(0.4 444.1 427.2)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="494.3" y="387.0" width="12.2" height="12.5" transform="rotate(6.7 500.5 393.3)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="471.5" y="476.2" width="12.6" height="9.3" transform="rotate(4.8 477.8 480.8)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="461.2" y="507.7" width="12.3" height="17.2" transform="rotate(2.7 467.3 516.3)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="501.1" y="387.6" width="7.7" height="8.1" transform="rotate(6.5 504.9 391.7)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="460.2" y="455.8" width="12.2" height="13.1" transform="rotate(1.1 466.3 462.4)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="549.2" y="506.9" width="11.3" height="6.5" transform="rotate(5.8 554.9 510.1)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="594.8" y="510.7" width="9.4" height="10.0" transform="rotate(-2.4 599.5 515.7)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="501.8" y="512.4" width="16.1" height="9.3" transform="rotate(-2.6 509.9 517.1)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="578.7" y="508.2" width="9.9" height="9.6" transform="rotate(4.5 583.7 513.0)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="601.3" y="479.4" width="16.4" height="13.6" transform="rotate(-6.4 609.5 486.2)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="558.2" y="410.0" width="12.3" height="6.7" transform="rotate(6.3 564.3 413.3)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="462.7" y="469.5" width="13.3" height="12.8" transform="rotate(5.8 469.4 475.9)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="504.0" y="397.8" width="6.9" height="9.4" transform="rotate(6.8 507.5 402.5)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="580.7" y="522.3" width="6.6" height="8.3" transform="rotate(0.4 584.0 526.5)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="424.4" y="438.6" width="7.8" height="7.6" transform="rotate(0.6 428.3 442.4)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="498.2" y="504.1" width="8.9" height="10.0" transform="rotate(-4.2 502.6 509.1)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="554.2" y="494.6" width="15.0" height="9.4" transform="rotate(5.2 561.6 499.3)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="175.5" y="329.1" width="20.5" height="14.5" transform="rotate(2.4 185.7 336.3)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="302.6" y="401.5" width="15.3" height="12.9" transform="rotate(-4.2 310.3 408.0)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="291.0" y="350.1" width="17.8" height="15.2" transform="rotate(7.4 299.9 357.7)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="290.0" y="394.0" width="10.1" height="11.9" transform="rotate(-6.3 295.1 399.9)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="222.8" y="383.3" width="13.7" height="12.6" transform="rotate(-2.0 229.7 389.6)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="228.9" y="382.0" width="15.6" height="17.3" transform="rotate(2.2 236.7 390.7)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="263.2" y="420.0" width="15.6" height="15.0" transform="rotate(4.8 271.0 427.5)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="212.6" y="325.1" width="19.0" height="12.3" transform="rotate(6.0 222.1 331.2)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="290.5" y="415.0" width="7.4" height="8.2" transform="rotate(-4.2 294.2 419.1)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="234.1" y="341.2" width="13.5" height="18.6" transform="rotate(-4.9 240.8 350.5)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="235.3" y="324.8" width="12.5" height="12.1" transform="rotate(-2.2 241.5 330.9)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="212.9" y="333.1" width="13.8" height="11.1" transform="rotate(4.5 219.8 338.7)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="237.1" y="320.5" width="14.9" height="8.8" transform="rotate(5.8 244.5 325.0)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="252.9" y="357.6" width="6.4" height="10.2" transform="rotate(5.0 256.1 362.7)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="253.2" y="312.5" width="12.6" height="10.3" transform="rotate(6.5 259.5 317.6)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="251.2" y="316.9" width="21.7" height="13.2" transform="rotate(0.1 262.1 323.5)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="242.4" y="362.9" width="7.7" height="13.7" transform="rotate(2.0 246.2 369.7)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+      <rect x="277.0" y="407.0" width="11.9" height="9.7" transform="rotate(2.8 282.9 411.9)" class="atlas-quarteirao atlas-quarteirao--esparso"/>
+  </g>
+
+  <path d="M 10,460 C 120,430 190,470 260,445 C 340,415 380,460 460,440 C 540,420 590,455 660,430 C 710,412 750,420 792,395" class="atlas-rio-a"/>
+  <path d="M 10,486 C 120,458 190,494 260,470 C 340,442 380,484 460,466 C 540,448 590,480 660,458 C 710,440 750,448 792,424" class="atlas-rio-b"/>
+
+  <g class="atlas-ruas-principais">
+      <path d="M 60.0,120.0 L 189.5,136.7 L 337.0,151.4 L 467.2,159.8 L 602.9,192.7 L 740.0,200.0" class="atlas-rua-principal"/>
+      <path d="M 80.0,480.0 L 208.4,464.7 L 346.6,435.2 L 494.3,417.5 L 621.6,406.9 L 760.0,380.0" class="atlas-rua-principal"/>
+      <path d="M 140.0,40.0 L 155.2,149.8 L 181.1,243.9 L 210.3,349.4 L 232.2,463.5 L 260.0,560.0" class="atlas-rua-principal"/>
+      <path d="M 440.0,30.0 L 460.3,129.3 L 457.6,245.7 L 476.6,360.4 L 488.1,454.9 L 500.0,570.0" class="atlas-rua-principal"/>
+      <path d="M 620.0,60.0 L 622.7,149.4 L 621.3,247.1 L 627.1,350.2 L 643.2,440.0 L 640.0,540.0" class="atlas-rua-principal"/>
+      <path d="M 60.0,280.0 L 194.8,280.2 L 320.7,298.8 L 462.2,302.7 L 589.2,319.1 L 720.0,320.0" class="atlas-rua-principal"/>
+  </g>
+  <g class="atlas-ruas-secundarias">
+      <path d="M 294.7,488.4 L 305.8,465.9 L 313.6,445.3" class="atlas-rua-secundaria"/>
+      <path d="M 471.4,506.6 L 452.2,549.9 L 433.1,587.5" class="atlas-rua-secundaria"/>
+      <path d="M 738.3,382.8 L 723.6,357.7 L 713.8,329.7" class="atlas-rua-secundaria"/>
+      <path d="M 265.8,235.5 L 254.4,209.5 L 238.8,189.6" class="atlas-rua-secundaria"/>
+      <path d="M 173.8,389.1 L 201.0,392.3 L 226.3,389.2" class="atlas-rua-secundaria"/>
+      <path d="M 395.1,425.4 L 423.9,431.0 L 442.8,443.7" class="atlas-rua-secundaria"/>
+      <path d="M 142.9,170.3 L 150.6,139.8 L 165.1,111.4" class="atlas-rua-secundaria"/>
+      <path d="M 684.3,442.8 L 673.8,401.1 L 669.3,367.8" class="atlas-rua-secundaria"/>
+      <path d="M 622.0,225.1 L 598.3,248.8 L 577.8,277.0" class="atlas-rua-secundaria"/>
+      <path d="M 116.8,371.2 L 116.6,352.2 L 120.3,338.9" class="atlas-rua-secundaria"/>
+      <path d="M 118.4,441.5 L 142.2,440.7 L 160.2,448.3" class="atlas-rua-secundaria"/>
+      <path d="M 585.3,300.7 L 586.3,321.3 L 594.8,332.9" class="atlas-rua-secundaria"/>
+      <path d="M 247.8,263.4 L 267.1,226.5 L 280.2,196.6" class="atlas-rua-secundaria"/>
+      <path d="M 739.8,462.5 L 771.3,472.5 L 796.9,485.4" class="atlas-rua-secundaria"/>
+      <path d="M 442.2,142.9 L 480.2,143.2 L 509.7,140.0" class="atlas-rua-secundaria"/>
+      <path d="M 588.0,303.6 L 568.8,304.3 L 558.2,295.1" class="atlas-rua-secundaria"/>
+      <path d="M 389.3,198.5 L 389.4,175.6 L 396.8,156.7" class="atlas-rua-secundaria"/>
+      <path d="M 498.5,372.4 L 459.1,378.0 L 422.3,374.9" class="atlas-rua-secundaria"/>
+      <path d="M 308.6,255.3 L 327.2,276.8 L 340.0,304.1" class="atlas-rua-secundaria"/>
+      <path d="M 562.8,470.2 L 579.0,448.5 L 586.6,424.4" class="atlas-rua-secundaria"/>
+      <path d="M 496.9,219.9 L 463.4,201.7 L 437.1,184.7" class="atlas-rua-secundaria"/>
+      <path d="M 240.3,205.3 L 222.9,227.1 L 197.8,258.7" class="atlas-rua-secundaria"/>
+      <path d="M 434.8,367.4 L 417.9,343.4 L 401.7,322.3" class="atlas-rua-secundaria"/>
+      <path d="M 383.9,68.5 L 412.8,65.5 L 446.9,55.6" class="atlas-rua-secundaria"/>
+      <path d="M 477.3,323.2 L 481.9,344.0 L 480.6,358.6" class="atlas-rua-secundaria"/>
+      <path d="M 511.8,157.9 L 486.6,143.9 L 459.8,125.9" class="atlas-rua-secundaria"/>
+      <path d="M 696.6,88.8 L 680.6,54.8 L 665.4,12.0" class="atlas-rua-secundaria"/>
+      <path d="M 257.6,82.8 L 273.6,95.6 L 282.8,111.5" class="atlas-rua-secundaria"/>
+      <path d="M 686.6,312.8 L 725.2,298.5 L 756.6,281.8" class="atlas-rua-secundaria"/>
+      <path d="M 261.4,513.3 L 278.4,530.9 L 302.9,541.0" class="atlas-rua-secundaria"/>
+      <path d="M 738.2,110.8 L 724.5,127.2 L 707.5,149.5" class="atlas-rua-secundaria"/>
+      <path d="M 632.1,455.4 L 660.2,440.1 L 682.9,430.6" class="atlas-rua-secundaria"/>
+      <path d="M 704.5,454.0 L 662.0,458.8 L 628.9,467.0" class="atlas-rua-secundaria"/>
+      <path d="M 688.1,364.1 L 698.2,407.4 L 713.6,445.7" class="atlas-rua-secundaria"/>
+  </g>
+
+  <g class="atlas-rotulos-bairro">
+      <text x="150" y="72" class="atlas-rotulo-bairro">HAMPSTEAD</text>
+      <text x="330" y="222" class="atlas-rotulo-bairro">SOHO</text>
+      <text x="225" y="345" class="atlas-rotulo-bairro">MAYFAIR</text>
+      <text x="565" y="300" class="atlas-rotulo-bairro">WHITECHAPEL</text>
+      <text x="470" y="500" class="atlas-rotulo-bairro">TOOTING</text>
+  </g>
+
+  <g class="atlas-rotulos-rua">
+      <text x="150" y="118" class="atlas-rotulo-rua" transform="rotate(-4 150 118)">Fleet St.</text>
+      <text x="440" y="60" class="atlas-rotulo-rua" transform="rotate(88 440 60)">Baker St.</text>
+      <text x="330" y="365" class="atlas-rotulo-rua" transform="rotate(-2 330 365)">Cheapside</text>
+      <text x="600" y="380" class="atlas-rotulo-rua" transform="rotate(6 600 380)">Brick Ln.</text>
+      <text x="150" y="500" class="atlas-rotulo-rua" transform="rotate(-3 150 500)">Whitehall</text>
+  </g>
+
+      <g class="atlas-escala" transform="translate(46,556)">
+        <line x1="0" y1="0" x2="90" y2="0"/>
+        <line x1="0" y1="-4" x2="0" y2="4"/>
+        <line x1="30" y1="-3" x2="30" y2="3"/>
+        <line x1="60" y1="-3" x2="60" y2="3"/>
+        <line x1="90" y1="-4" x2="90" y2="4"/>
+        <text x="0" y="16">0</text>
+        <text x="90" y="16">2 milhas</text>
+      </g>
+
+  <g class="atlas-bussola" transform="translate(730,64)">
+    <circle r="30" class="atlas-bussola-anel-ext"/>
+    <circle r="20" class="atlas-bussola-anel"/>
+    <path d="M0,-26 L6,0 L0,26 L-6,0 Z" class="atlas-bussola-agulha"/>
+    <path d="M-26,0 L0,5 L26,0 L0,-5 Z" class="atlas-bussola-agulha atlas-bussola-agulha--secundaria"/>
+    <text y="-38" class="atlas-bussola-n">N</text>
+  </g>
+
+  <rect x="8" y="8" width="784" height="584" class="atlas-moldura-interna"/>
+
+  <rect x="0" y="0" width="800" height="600" class="atlas-textura-camada" filter="url(#atlas-textura-papel)"/>
+  <rect x="0" y="0" width="800" height="600" fill="url(#atlas-vinheta-mapa)" class="atlas-vinheta-camada"/>
+
+  <g id="atlas-marcadores"></g>
+</svg>
+  </div>
+
+  <div class="atlas-locais" id="atlas-locais">
+    <!-- blocos gerados por script.js a partir de content.js -->
+  </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO 4 — A ORDEM                                      -->
+<!-- ===================================================== -->
+<section id="ordem" class="secao secao-ordem">
+
+  <div class="secao-cabecalho">
+    <span class="secao-rotulo">03 · A Ordem</span>
+    <h2 class="secao-titulo">Basarab</h2>
+  </div>
+
+  <div class="ordem-epigrafe">
+    <p class="ordem-epigrafe-latim">Per sanguinem, pro sanguine.</p>
+    <p class="ordem-epigrafe-traducao">Pelo sangue. Para o sangue.</p>
+  </div>
+
+  <div class="ordem-documentos" id="ordem-documentos">
+    <!-- 4 documentos gerados por script.js a partir de content.js -->
+  </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO 5 — MEMÓRIAS DE EDMUND                           -->
+<!-- ===================================================== -->
+<section id="memorias" class="secao secao-memorias">
+
+  <div class="secao-cabecalho">
+    <span class="secao-rotulo">04 · Memórias</span>
+    <h2 class="secao-titulo">Memórias de Edmund</h2>
+    <p class="secao-subtitulo">Algumas coisas o tempo não conseguiu levar.</p>
+  </div>
+
+  <div class="memorias-carta-moldura">
+    <div class="memorias-carta-papel" id="memorias-carta">
+      <!-- preenchido por script.js a partir de content.js -->
+    </div>
+  </div>
+
+  <div class="memorias-guardados">
+    <div class="secao-cabecalho secao-cabecalho--menor">
+      <h3 class="memorias-guardados-titulo">O que ele guardou</h3>
+      <p class="secao-subtitulo">Algumas lembranças sobrevivem de formas inesperadas.</p>
+    </div>
+    <div class="memorias-itens" id="memorias-itens">
+      <!-- preenchido por script.js a partir de content.js -->
+    </div>
+  </div>
+
+</section>
+
+<!-- lightbox — reaproveitado pelos itens de "O que ele guardou" -->
+<div class="lightbox-overlay" id="lightbox-overlay" hidden>
+  <button class="lightbox-fechar" id="lightbox-fechar" aria-label="Fechar imagem" type="button">
+    <span aria-hidden="true">×</span>
+  </button>
+  <img class="lightbox-imagem" id="lightbox-imagem" src="" alt="">
+</div>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO 6 — O SUBMUNDO DE EDMUND                         -->
+<!-- ===================================================== -->
+<section id="submundo" class="secao secao-submundo">
+
+  <div class="secao-cabecalho">
+    <span class="secao-rotulo">05 · Território</span>
+    <h2 class="secao-titulo">O Submundo de Edmund</h2>
+    <p class="secao-subtitulo">Ele parece viver sozinho.</p>
+    <p class="submundo-subtitulo-secundaria">Mas Hampstead guarda coisas que não aparecem nos mapas.</p>
+  </div>
+
+  <div class="submundo-cartoes" id="submundo-cartoes">
+    <!-- 3 cartões gerados por script.js a partir de content.js -->
+  </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO 7 — ENCERRAMENTO / WATTPAD                       -->
+<!-- ===================================================== -->
+<section id="encerramento" class="secao secao-encerramento">
+  <div class="encerramento-conteudo" id="encerramento-conteudo">
+    <!-- preenchido por script.js a partir de content.js -->
+  </div>
+</section>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
